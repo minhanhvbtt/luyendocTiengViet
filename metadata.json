@@ -1,0 +1,8 @@
+{
+  "name": "Hành Trình Luyện Đọc AI",
+  "description": "Ứng dụng luyện đọc tiếng Việt thông minh cho học sinh, sử dụng AI để nhận diện và sửa lỗi phát âm.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
